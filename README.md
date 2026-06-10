@@ -7,7 +7,8 @@ Awesome Machine Learning / Deep Learning Rust repositories
 
 * [Qdrant](https://github.com/qdrant/qdrant) - High-performance, massive-scale Vector Database for the next generation of AI.
 * [postgresml](https://github.com/postgresml/postgresml) - The GPU-powered AI application database. Get your app to market faster using the simplicity of SQL and the latest NLP, ML + LLM models.
-* [Cozo DB](https://github.com/cozodb/cozo) - A transactional, relational-graph-vector database that uses Datalog for query. The hippocampus for AI! 
+* [Cozo DB](https://github.com/cozodb/cozo) - A transactional, relational-graph-vector database that uses Datalog for query. The hippocampus for AI!
+* [null-drift](https://github.com/CodNoob100/null-drift) - Constant O(1) memory bare-metal state accumulator for continuous AI agents.
 
 
 ## Library / Framework
