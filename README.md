@@ -20,4 +20,8 @@ Awesome Machine Learning / Deep Learning Rust repositories
 * [dfdx](https://github.com/coreylowman/dfdx) - Deep learning in Rust, with shape checked tensors and neural networks
 * [ModelFox](https://github.com/modelfoxdotdev/modelfox) - makes it easy to train, deploy, and monitor machine learning models.
 * [Luminal](https://github.com/jafioti/luminal) - Deep learning at the speed of light.
-* [smartcore](https://github.com/smartcorelib/smartcore) - A comprehensive library for machine learning and numerical computing. 
+* [smartcore](https://github.com/smartcorelib/smartcore) - A comprehensive library for machine learning and numerical computing.
+
+## Applications
+
+* [Mold](https://github.com/utensils/mold) - CLI-native local AI image/video/3D generation (Rust/Candle, CUDA/Metal, MCP) for people, scripts, and agents.
