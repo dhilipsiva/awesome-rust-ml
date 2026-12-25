@@ -21,3 +21,4 @@ Awesome Machine Learning / Deep Learning Rust repositories
 * [ModelFox](https://github.com/modelfoxdotdev/modelfox) - makes it easy to train, deploy, and monitor machine learning models.
 * [Luminal](https://github.com/jafioti/luminal) - Deep learning at the speed of light.
 * [smartcore](https://github.com/smartcorelib/smartcore) - A comprehensive library for machine learning and numerical computing. 
+* [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency Rust neuro-symbolic safety envelope verifier and QUBO optimization harness with C-ABI FFI.
